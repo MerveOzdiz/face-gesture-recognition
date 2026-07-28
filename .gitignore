@@ -1,0 +1,35 @@
+# Environment & IDE
+venv/
+env/
+ENV/
+.venv/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models & Downloads (Automatically downloaded on first run by main.py)
+models/*.task
+models/*.tflite
+models/*.download
+!models/.gitkeep
+
+# Personal Biometrics & Dynamic Datasets
+dataset/*
+!dataset/.gitkeep
+
+# Trained Recognizer Models & Label Maps
+trainer/*.yml
+trainer/*.pkl
+trainer/.fresh_registration_test_ready
+!trainer/.gitkeep
+
+# System & OS Files
+desktop.ini
+Thumbs.db
